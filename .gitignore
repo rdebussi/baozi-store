@@ -1,0 +1,15 @@
+/target/
+/data/
+*.mv.db
+*.trace.db
+*.lock.db
+*.log
+.env
+.env.*
+/privado/
+/prints/
+/capturas/
+*.postman_environment.json
+.idea/
+.vscode/
+*.iml
